@@ -52,8 +52,6 @@ This networking project takes on the task of designing and building an enterpris
 
 PSDN have specific network requirements detailed in the [RFP Design Document](./Design_Documents/PSNetworks_RFP.md) that will enable the business to function properly.
 
-Here's a blank template to get started. To avoid retyping too much info, do a search and replace with your text editor for the following: `github_username`, `repo_name`, `twitter_handle`, `linkedin_username`, `email_client`, `email`, `project_title`, `project_description`, `project_license`
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
@@ -116,7 +114,7 @@ Distributed under the GPL v3 license. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@ThePacketSlinger](https://youtube.com/@ThePacketSlinger)
+Emory Lindsey - [@ThePacketSlinger](https://youtube.com/@ThePacketSlinger) - [LinkedIn](https://linkedin.com/in/emorylindsey)
 
 Project Link: [Packet Slinger Distribution Networks](https://github.com/packet-slinger/Packet_Slinger_Distribution_Networks)
 
@@ -140,7 +138,7 @@ Project Link: [Packet Slinger Distribution Networks](https://github.com/packet-s
 [license-shield]: https://img.shields.io/github/license/packet-slinger/Packet_Slinger_Distribution_Networks.svg?style=for-the-badge
 [license-url]: https://github.com/packet-slinger/Packet_Slinger_Distribution_Networks/blob/main/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/linkedin_username
+[linkedin-url]: https://linkedin.com/in/emorylindsey
 [youtube-shield]: https://img.shields.io/badge/-YouTube-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [youtube-url]: https://youtube.com/@ThePacketSlinger
 [product-screenshot]: images/screenshot.png
