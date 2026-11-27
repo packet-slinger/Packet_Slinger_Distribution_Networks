@@ -48,9 +48,8 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-This networking project takes on the task of designing and building an enterprise network for the ficititious company known as Packet Slinger Distrubtion Networks (PSDN).
+This is an enterprise network deployment for the ficititious company known as Packet Slinger Distrubtion Networks (PSDN). This project provides a collection of both implementation guides and lab guides. The goal of this project is to build the fundamental skills of designing, implementing, and troubleshooting an enterprise network.
 
-PSDN have specific network requirements detailed in the [RFP Design Document](./Design_Documents/PSNetworks_RFP.md) that will enable the business to function properly.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -59,7 +58,10 @@ PSDN have specific network requirements detailed in the [RFP Design Document](./
 <!-- GETTING STARTED -->
 ## Getting Started
 
-You can use the <a href="#configuration-guides">Configuration Guides</a> to practice implementing the various technologies or you can use the <a href="#lab-files">Lab Files</a> to easily replicate each lab and intentionally break the config and practice troubleshooting.
+PSDN has specific network requirements, detailed in the [RFP Design Document](./Design_Documents/PSNetworks_RFP.md), that you should familiarize yourself with before starting.
+
+Reference the <a href="#configuration-guides">Configuration Guides</a> for configuring each network start to finish. Use the <a href="#lab-files">Lab Files</a> to easily replicate the lab networks and intentionally break them to practice troubleshooting.
+
 
 <!-- Configuration Guides -->
 ### Configuration Guides
