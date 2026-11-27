@@ -107,7 +107,7 @@ Open the lab of interest in [Packet Tracer](https://www.netacad.com/packet-trace
 <!-- LICENSE -->
 ## License
 
-Distributed under the GPL v3 license. See `LICENSE.txt` for more information.
+Distributed under the GPL v3 license. See `LICENSE` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
