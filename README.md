@@ -67,7 +67,7 @@ Reference the <a href="#configuration-guides">Configuration Guides</a> for confi
 ### Configuration Guides
 The configuration guides walk you through the step-by-step procedure for building each piece of the network infrastructure.
 
-The guides are organized in a sequential order; however, feel free to jump around for the particular network technolociges you are interested in implementing.
+The guides are organized in a sequential order each building off the one before it.
 
 The configuration guides are layed out as follows:
 - [Branch Office](./Config_Guides/BranchOffice)
@@ -80,7 +80,7 @@ To easily replicate the labs, run the following in your terminal:
 git clone https://github.com/packet-slinger/Packet_Slinger_Distribution_Networks.git
 ```
 
-Open the LabFiles directory within [Packet Tracer](https://www.netacad.com/packet-tracer-download).
+Open the lab of interest in [Packet Tracer](https://www.netacad.com/packet-tracer-download).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
