@@ -116,7 +116,7 @@ Distributed under the GPL v3 license. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@youtube_handle](https://youtube.com/youtube_handle) - email@email_client.com
+Your Name - [@ThePacketSlinger](https://youtube.com/@ThePacketSlinger)
 
 Project Link: [Packet Slinger Distribution Networks](https://github.com/packet-slinger/Packet_Slinger_Distribution_Networks)
 
@@ -142,5 +142,5 @@ Project Link: [Packet Slinger Distribution Networks](https://github.com/packet-s
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/linkedin_username
 [youtube-shield]: https://img.shields.io/badge/-YouTube-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[youtube-url]: https://youtube.com/@channel
+[youtube-url]: https://youtube.com/@ThePacketSlinger
 [product-screenshot]: images/screenshot.png
