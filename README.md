@@ -88,13 +88,13 @@ Open the lab of interest in [Packet Tracer](https://www.netacad.com/packet-trace
 <!-- ROADMAP -->
 ## Roadmap
 
-- [ ] Design Scalable IP Scheme for PSDN's Office Structure
-- [ ] Build Basic Branch Office Network
-  - [ ] Implement network switch base configuration
-  - [ ] Configure switch VLANs according to the [RFP](./Design_Documents/PSNetworks_RFP.md)
-  - [ ] Implement VLAN port assignments
-  - [ ] Implement Router on a Stick
-  - [ ] Establish Internet Access
+- [x] Design Scalable IP Scheme for PSDN's Office Structure
+- [x] Build Basic Branch Office Network
+  - [x] Implement network switch base configuration
+  - [x] Configure switch VLANs according to the [RFP](./Design_Documents/PSNetworks_RFP.md)
+  - [x] Implement VLAN port assignments
+  - [x] Implement Router on a Stick
+  - [x] Establish Internet Access
 - [ ] Harden Branch Office Network
   - [ ] Implement link redundancy with Spanning Tree
   - [ ] Fully utilize link bandwidth with LACP
