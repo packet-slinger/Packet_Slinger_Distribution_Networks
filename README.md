@@ -13,7 +13,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/packet-slinger/Packet_Slinger_Distribution_Networks">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+    <img src="Res/PSDN_Logo.jpeg" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">Packet Slinger Distribution Networks</h3>
