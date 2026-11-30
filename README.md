@@ -99,6 +99,7 @@ Open the lab of interest in [Packet Tracer](https://www.netacad.com/packet-trace
   - [ ] Implement link redundancy with Spanning Tree
   - [ ] Fully utilize link bandwidth with LACP
   - [ ] Optimize access ports with portfast and bpduguard
+  - [ ] Protect network ports with 802.1X port security
 - [ ] Build Regional Office Network
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
