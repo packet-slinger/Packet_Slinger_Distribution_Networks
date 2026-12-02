@@ -73,7 +73,7 @@ The configuration guides walk you through the step-by-step procedure for buildin
 
 The guides are organized in a sequential order each building off the one before it.
 
-The configuration guides are layed out as follows:
+The configuration guides can be found below:
 - [Branch Office](./Config_Guides/BranchOffice)
 
 <!-- Lab Files -->
