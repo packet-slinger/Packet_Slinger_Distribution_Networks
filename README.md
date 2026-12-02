@@ -6,8 +6,12 @@
 [![Contributors][contributors-shield]][contributors-url]
 [![project_license][license-shield]][license-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
-[![YouTube][youtube-shield]][youtube-url]
 
+<!--
+Add Youtube URL once first video is uploaded
+
+[![YouTube][youtube-shield]][youtube-url]
+->
 
 <!-- PROJECT LOGO -->
 <br />
