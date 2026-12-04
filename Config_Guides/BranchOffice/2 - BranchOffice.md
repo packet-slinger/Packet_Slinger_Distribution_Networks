@@ -181,10 +181,10 @@ Branch offices at Packet Slinger Networks have the following VLAN design:
     BO-RTR01(dhcp-config)# exit
 
     !Define DHCP exclusions
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.1 10.0.20.5
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.17
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.33
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.49
+    BO-RTR01(config)# ip dhcp excluded-address 10.0.20.1 10.0.20.5
+    BO-RTR01(config)# ip dhcp excluded-address 10.0.20.17
+    BO-RTR01(config)# ip dhcp excluded-address 10.0.20.33
+    BO-RTR01(config)# ip dhcp excluded-address 10.0.20.49
 
     !Best Practice: Now enable the router interface to avoid DHCP Binding issues
     BO-RTR01(config)# inter gi0/0/1
