@@ -14,10 +14,10 @@ Branch offices at Packet Slinger Networks consist of the following:
 ## Configuration
 ### 1. VLANs
 Branch offices at Packet Slinger Networks have the following VLAN design:
-- VLAN 10 (Management Network) - 10.0.20.0/27
-- VLAN 20 (Corporate Network) -  10.0.20.32/27
-- VLAN 30 (VOIP/Phones Network) - 10.0.20.64/24
-- VLAN 40 (SECURITY Network) - 10.0.20.96/27
+- VLAN 10 (Management Network) - 10.0.20.0/28
+- VLAN 20 (Corporate Network) -  10.0.20.16/28
+- VLAN 30 (VOIP/Phones Network) - 10.0.20.32/28
+- VLAN 40 (SECURITY Network) - 10.0.20.48/28
 
 1. Add VLANs to switch trunks
 
@@ -125,22 +125,22 @@ Branch offices at Packet Slinger Networks have the following VLAN design:
     BO-RTR01(config)# interface gi0/0/1.10
     BO-RTR01(config-subif)# description MANAGEMENT
     BO-RTR01(config-subif)# encapsulation dot1q 10
-    BO-RTR01(config-subif)# ip address 10.0.20.1 255.255.255.224
+    BO-RTR01(config-subif)# ip address 10.0.20.1 255.255.255.240
     BO-RTR01(config)# exit
     BO-RTR01(config)# interface gi0/0/1.20
     BO-RTR01(config-subif)# description CORPORATE
     BO-RTR01(config-subif)# encapsulation dot1q 20
-    BO-RTR01(config-subif)# ip address 10.0.20.33 255.255.255.224
+    BO-RTR01(config-subif)# ip address 10.0.20.17 255.255.255.240
     BO-RTR01(config-subif)# exit
     BO-RTR01(config)# interface gi0/0/1.30
     BO-RTR01(config-subif)# description VOIP
     BO-RTR01(config-subif)# encapsulation dot1q 30
-    BO-RTR01(config-subif)# ip address 10.0.20.65 255.255.255.224
+    BO-RTR01(config-subif)# ip address 10.0.20.33 255.255.255.240
     BO-RTR01(config-subif)# exit
     BO-RTR01(config)# interface gi0/0/1.40
     BO-RTR01(config-subif)# description SECURITY
     BO-RTR01(config-subif)# encapsulation dot1q 40
-    BO-RTR01(config-subif)# ip address 10.0.20.97 255.255.255.224
+    BO-RTR01(config-subif)# ip address 10.0.20.49 255.255.255.240
     BO-RTR01(config-subif)# exit
       ```
 
@@ -150,7 +150,7 @@ Branch offices at Packet Slinger Networks have the following VLAN design:
     ```cisco
     ! Define DCHP Pool for the Managment network
     BO-RTR01(config)# ip dhcp pool MANAGEMENT-10
-    BO-RTR01(dhcp-config)# network 10.0.20.0 255.255.255.224
+    BO-RTR01(dhcp-config)# network 10.0.20.0 255.255.255.240
     BO-RTR01(dhcp-config)# default-router 10.0.20.1
     BO-RTR01(dhcp-config)# domain-name packetslinger.local
     BO-RTR01(dhcp-config)# dns-server 8.8.8.8
@@ -158,33 +158,33 @@ Branch offices at Packet Slinger Networks have the following VLAN design:
 
     ! Define DHCP pool for the Corporate network
     BO-RTR01(config)# ip dhcp pool CORPORATE-20
-    BO-RTR01(dhcp-config)# network 10.0.20.32 255.255.255.224
-    BO-RTR01(dhcp-config)# default-router 10.0.20.33
+    BO-RTR01(dhcp-config)# network 10.0.20.16 255.255.255.240
+    BO-RTR01(dhcp-config)# default-router 10.0.20.17
     BO-RTR01(dhcp-config)# domain-name packetslinger.local
     BO-RTR01(dhcp-config)# dns-server 8.8.8.8
     BO-RTR01(dhcp-config)# exit
 
     ! Define DHCP pool for the VOIP network
     BO-RTR01(config)# ip dhcp pool VOIP-30
-    BO-RTR01(dhcp-config)# network 10.0.20.64 255.255.255.224
-    BO-RTR01(dhcp-config)# default-router 10.0.20.65
+    BO-RTR01(dhcp-config)# network 10.0.20.32 255.255.255.240
+    BO-RTR01(dhcp-config)# default-router 10.0.20.33
     BO-RTR01(dhcp-config)# domain-name packetslinger.local
     BO-RTR01(dhcp-config)# dns-server 8.8.8.8
     BO-RTR01(dhcp-config)# exit
 
     ! Define DHCP pool for the Security network
     BO-RTR01(config)# ip dhcp pool SECURITY-40
-    BO-RTR01(dhcp-config)# network 10.0.20.96 255.255.255.224
-    BO-RTR01(dhcp-config)# default-router 10.0.20.97
+    BO-RTR01(dhcp-config)# network 10.0.20.48 255.255.255.240
+    BO-RTR01(dhcp-config)# default-router 10.0.20.49
     BO-RTR01(dhcp-config)# domain-name packetslinger.local
     BO-RTR01(dhcp-config)# dns-server 8.8.8.8
     BO-RTR01(dhcp-config)# exit
 
     !Define DHCP exclusions
     BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.1 10.0.20.5
+    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.17
     BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.33
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.65
-    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.97
+    BO-RTO1(config)# ip dhcp excluded-addresses 10.0.20.49
 
     !Best Practice: Now enable the router interface to avoid DHCP Binding issues
     BO-RTR01(config)# inter gi0/0/1
@@ -212,10 +212,10 @@ Branch offices at Packet Slinger Networks have the following VLAN design:
     BO-RTR01# conf t
     ! Define IP Access List for NAT-capable networks
     BO-RTR01(config)# ip access-list standard INTERNET_NAT
-    BO-RTR01(config-std-nacl)# permit 10.0.20.0 0.0.0.31
-    BO-RTR01(config-std-nacl)# permit 10.0.20.32 0.0.0.31
-    BO-RTR01(config-std-nacl)# permit 10.0.20.64 0.0.0.31
-    BO-RTR01(config-std-nacl)# permit 10.0.20.96 0.0.0.31
+    BO-RTR01(config-std-nacl)# permit 10.0.20.0 0.0.0.15
+    BO-RTR01(config-std-nacl)# permit 10.0.20.16 0.0.0.15
+    BO-RTR01(config-std-nacl)# permit 10.0.20.32 0.0.0.15
+    BO-RTR01(config-std-nacl)# permit 10.0.20.48 0.0.0.15
     BO-RTR01(config-std-nacl)# exit
 
     ! Configure NAT using access list
