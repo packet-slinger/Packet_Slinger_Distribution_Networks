@@ -68,16 +68,23 @@ Reference the <a href="#configuration-guides">Configuration Guides</a> for confi
 
 
 <!-- Configuration Guides -->
-### Configuration Guides
+### 01 - Configuration Guides
 The configuration guides walk you through the step-by-step procedure for building each piece of the network infrastructure.
 
-The guides are organized in a sequential order each building off the one before it.
-
-The configuration guides can be found below:
+The guides are organized in a sequential order each building off the tuvw890The configuration guides can be found below:
 - [Branch Office](./Config_Guides/BranchOffice)
 
+<!--Code Files-->
+### 02 - Code
+This is the code repository for all automation scripts used to efficiently manage the P.S.D.N. network.
+Lab files are organized as follows:
+
+```
+└── 01-Global (Scripts used across the entire org network)
+```
+
 <!-- Lab Files -->
-### Lab Files
+### 03 - Lab Files
 
 To easily replicate the labs, run the following in your terminal:
 ```sh
@@ -90,7 +97,7 @@ Open the lab of interest in [Packet Tracer](https://www.netacad.com/packet-trace
 
 
 <!-- ROADMAP -->
-## Roadmap
+## 04 - Roadmap
 
 - [x] Design Scalable IP Scheme for PSDN's Office Structure
 - [x] Build Basic Branch Office Network
