@@ -23,14 +23,20 @@ devices = [
         "password": device_passwd,
         "secret": enable_passwd,
     },
+    {
+        "device_type": "cisco_ios",
+        "host": "10.0.20.5",
+        "username": "cisco",
+        "password": device_passwd,
+        "secret": enable_passwd,
+    },
 ]
 
 # Runtime variables
 output = []
 
 # Establish connection
-for device in devices:
-    output = command_wrapper.execute_commands(device,commands)
+output = command_wrapper.execute_commands(devices,commands)
 
 for line in output:
     print(line)
