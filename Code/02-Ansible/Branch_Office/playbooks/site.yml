@@ -1,0 +1,13 @@
+---
+- name: Branch Office Switch Configuration
+  hosts: switch_prod
+  become: true
+  check_mode: true
+  tasks:
+    - name: 1. Ensure VLAN 10 exists
+      cisco.ios.ios_vlans:
+        config:
+          - vlan_id: 10
+            name: MANAGEMENT
+            state: active
+        state: merged

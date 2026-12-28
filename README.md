@@ -80,7 +80,20 @@ This is the code repository for all automation scripts used to efficiently manag
 Lab files are organized as follows:
 
 ```
-└── 01-Global (Scripts used across the entire org network)
+├── 01-Global_Scripts       (Scripts used across the org)
+│   └── automation_helper   (Collection of Helper modules)
+└── 02-Ansible
+    └── Branch_Office       (Ansible folder for Branch Office)
+        ├── inventory       (Ansible inventory)
+        └── playbooks       (Ansible playbooks)
+        
+├── 01-Global_Scripts       (Scripts used across the org)
+│   ├── automation_helper   (Collection of Helper modules) 
+└── 02-Ansible
+    └── Branch_Office       (Ansible folder for each site)
+        ├── ansible.cfg     (Ansible config for each site)
+        ├── inventory       (Ansible inventory)
+        └── playbooks       (Ansible playbooks)
 ```
 
 <!-- Lab Files -->
