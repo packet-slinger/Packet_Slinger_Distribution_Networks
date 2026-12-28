@@ -1,5 +1,3 @@
-from pydoc import doc
-
 from netmiko import ConnectHandler
 from netmiko.exceptions import NetmikoAuthenticationException, NetmikoTimeoutException
 
