@@ -1,29 +1,7 @@
 #!/usr/bin/env python3
 
 # Necessary libraries
-from netmiko import ConnectHandler
-from netmiko.exceptions import NetmikoAuthenticationException, NetmikoTimeoutException
-
-def execute_commands(device, commands):
-    output = []
-
-    try:
-        conn = ConnectHandler(**device)
-        conn.enable()
-
-        for command in commands:
-            res = conn.send_command(command)
-            output.append(res)
-
-        conn.disconnect()
-
-    except NetmikoTimeoutException:
-        print(f"[!] Device {device['ip']} not reachable!")
-    except NetmikoAuthenticationException:
-        print(f"Authentication failed for {device['ip']}")
-
-    return output
-
+from automation_helper import command_wrapper
 
 # Status report commands
 commands = [
@@ -43,9 +21,12 @@ devices = [
     },
 ]
 
+# Runtime variables
+output = []
+
 # Establish connection
 for device in devices:
-    output = execute_commands(device,commands)
+    output = command_wrapper.execute_commands(device,commands)
 
 for line in output:
     print(line)
