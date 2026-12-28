@@ -16,19 +16,18 @@ def execute_commands(devices, commands):
 
     for device in devices:
         try:
-            conn = ConnectHandler(**device)
-            conn.enable()
 
-            for command in commands:
-                res = conn.send_command(command)
-                output.append(res)
+            with ConnectHandler(**device) as conn:
+                conn.enable()
 
-            conn.disconnect()
+                for command in commands:
+                    res = conn.send_command(command)
+                    output.append(res)
 
         except NetmikoTimeoutException:
-            print(f"[!] Device {device['ip']} not reachable!")
+            print(f"[!] Device {device['host']} not reachable!")
         except NetmikoAuthenticationException:
-            print(f"Authentication failed for {device['ip']}")
+            print(f"Authentication failed for {device['host']}")
 
     return output
 
@@ -45,19 +44,19 @@ def configure_devices(devices, commands):
     output = []
     for device in devices:
         try:
-            conn = ConnectHandler(**device)
-            conn.enable()
 
-            conn.send_config_set(commands)
-            res = conn.send_command("show running-config")
-            output.append(res)
-            conn.save_config()
-            conn.disconnect()
+            with ConnectHandler(**device) as conn:
+                conn.enable()
+
+                conn.send_config_set(commands)
+                res = conn.send_command("show running-config")
+                output.append(res)
+                conn.save_config()
 
         except NetmikoTimeoutException:
-            print(f"[!] Device {device['ip']} not reachable!")
+            print(f"[!] Device {device['host']} not reachable!")
         except NetmikoAuthenticationException:
-            print(f"Authentication failed for {device['ip']}")
+            print(f"Authentication failed for {device['host']}")
 
     return output
 
@@ -75,18 +74,17 @@ def configure_devices_from_file(devices, file):
     output = []
     for device in devices:
         try:
-            conn = ConnectHandler(**device)
-            conn.enable()
 
-            conn.send_config_from_file(file)
-            res = conn.send_command("show running-config")
-            output.append(res)
-            conn.save_config()
-            conn.disconnect()
+            with ConnectHandler(**device) as conn:
+                conn.enable()
+                conn.send_config_from_file(file)
+                res = conn.send_command("show running-config")
+                output.append(res)
+                conn.save_config()
 
         except NetmikoTimeoutException:
-            print(f"[!] Device {device['ip']} not reachable!")
+            print(f"[!] Device {device['host']} not reachable!")
         except NetmikoAuthenticationException:
-            print(f"Authentication failed for {device['ip']}")
+            print(f"Authentication failed for {device['host']}")
 
     return output
